@@ -1,0 +1,59 @@
+
+{% extends 'portal/base.html' %}
+
+{% block title %}Home | NTC Student Hub{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <h2>Welcome to NTC Student Hub</h2>
+
+    <p>
+        Empowering students through knowledge, innovation,
+        and opportunities. Discover a better way to learn
+        and grow with our academic community.
+    </p>
+
+    <a href="{% url 'about' %}" class="btn">
+        Discover More →
+    </a>
+</section>
+
+<section class="content-section" style="margin-top: 40px;">
+    <h2>Explore Our Portal</h2>
+
+    <p>
+        Everything you need to support your academic
+        journey starts here.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📚 Quality Education</h3>
+            <p>
+                Develop your knowledge and discover
+                new learning opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>👥 Student Community</h3>
+            <p>
+                Connect with fellow learners and
+                build meaningful relationships.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Academic Excellence</h3>
+            <p>
+                Improve your skills and prepare
+                yourself for future success.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
